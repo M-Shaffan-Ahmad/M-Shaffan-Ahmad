@@ -11,7 +11,7 @@ Founder, **Ishraaq Labs** (PSEB-registered studio) · Islamabad, Pakistan (`UTC+
 
 | Repository | Stack | Overview |
 |---|---|---|
-| [`zaad-ul-quran-web`](https://github.com/M-Shaffan-Ahmad/zaad-ul-quran-web) | **TypeScript, React** | Mobile-first Quran reading, understanding & Finger-Glide Tajweed web app — Digital Khatt Arabic scripts, word-level meanings & audio, Roman Urdu/English translations, and local progress tracking. |
+| [`zaad-ul-quran-web`](https://github.com/M-Shaffan-Ahmad/zaad-ul-quran-web) | **TypeScript, React** | Standalone Quran reading, understanding & Finger-Glide Tajweed web app built for BuildGood (Ramadan) — Digital Khatt Arabic scripts, word-level meanings & audio, Roman Urdu/English translations, and local progress tracking (separate from the Google Play mobile app below). |
 | [`medusa_pro`](https://github.com/M-Shaffan-Ahmad/medusa_pro) | **Python, PyTorch** | Medusa speculative-decoding acceleration extensions — TurboQuant, custom trees, and local LLM decoding benchmark artifacts. |
 | [`TrialMatch-A-traceable-screening-workspace`](https://github.com/M-Shaffan-Ahmad/TrialMatch-A-traceable-screening-workspace) | **Python** | Traceable GenAI screening workspace including IEEE-format report, browser app setup, and demo walkthrough. |
 | [`AI_Quiz_Generator`](https://github.com/M-Shaffan-Ahmad/AI_Quiz_Generator) | **Python, ML/BERT** | Reading-comprehension quiz generation system (RACE dataset) with optional BERT verifier, distractor generation, evaluation harness, and Streamlit UI. |
